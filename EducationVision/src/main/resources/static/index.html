@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EducationVision AI - Future of Learning</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="cyber-grid"></div>
+    <div class="floating-particles"></div>
+
+    <!-- Futuristic Header -->
+    <header id="main-header" style="display: none;">
+        <div class="logo-container" onclick="navigateTo('home')">
+            <div class="logo-glow"></div>
+            <span class="logo">EDUCATIONVISION <span class="logo-ai">AI</span></span>
+        </div>
+        <nav class="nav-menu">
+            <a href="#" onclick="navigateTo('courses')" class="nav-link">
+                <i class="fas fa-graduation-cap"></i> Courses
+            </a>
+            <a href="#" onclick="navigateTo('mother-ai-dashboard')" class="nav-link">
+                <i class="fas fa-brain"></i> MotherAI
+            </a>
+            <a href="#" onclick="navigateTo('vision')" class="nav-link">
+                <i class="fas fa-rocket"></i> Vision
+            </a>
+            <button class="cyber-btn" onclick="toggleChatModal()">
+                <span class="btn-text">AI Assistant</span>
+                <span class="btn-glow"></span>
+            </button>
+            <a href="#" onclick="navigateTo('mother-ai-dashboard')" class="profile-icon">
+                <i class="fas fa-user-astronaut"></i>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Login Page -->
+    <section id="login-page" class="page">
+        <div class="login-wrapper">
+            <div class="hologram-border"></div>
+            <div class="login-container">
+                <div class="logo-section">
+                    <div class="animated-logo">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h1 class="glitch-text" data-text="EDUCATIONVISION AI">EDUCATIONVISION AI</h1>
+                </div>
+                
+                <p class="tagline">Neural Learning Interface • Quantum Education Platform</p>
+                
+                <form class="login-form" onsubmit="event.preventDefault(); handleLogin();">
+                    <div class="input-group">
+                        <i class="fas fa-user-circle input-icon"></i>
+                        <input type="text" id="username-input" placeholder="Username" value="ogteam" required>
+                        <div class="input-line"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input type="password" id="password-input" placeholder="Password" value="ogteam" required>
+                        <div class="input-line"></div>
+                    </div>
+                    
+                    <button type="submit" class="cyber-login-btn">
+                        <span class="btn-content">
+                            <i class="fas fa-sign-in-alt"></i> INITIALIZE SYSTEM
+                        </span>
+                        <span class="btn-particles"></span>
+                    </button>
+                </form>
+                
+                <div class="default-creds">
+                    <span class="blink-text">DEFAULT ACCESS:</span> ogteam / ogteam
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Page -->
+    <section id="home-page" class="page">
+        <div class="hero-section">
+            <div class="hero-particles"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">THE FUTURE OF</span>
+                    <span class="title-main gradient-text">EDUCATION IS HERE</span>
+                </h1>
+                <p class="hero-subtitle">AI-Powered • Immersive VR • Personalized Learning Matrix</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">Active Learners</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">AI Modules</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <button class="cyber-btn primary-glow" onclick="navigateTo('courses')">
+                        <span class="btn-text">EXPLORE COURSES</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="cyber-btn secondary-glow" onclick="simulateFutureSelf()">
+                        <span class="btn-text">VR EXPERIENCE</span>
+                        <i class="fas fa-vr-cardboard"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-container">
+            <h2 class="section-title">
+                <span class="title-accent">NEXT-GEN</span> LEARNING PILLARS
+            </h2>
+            
+            <div class="feature-grid">
+                <div class="feature-card" onclick="navigateTo('mother-ai-dashboard')">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart-pulse"></i>
+                        </div>
+                        <h3>MotherAI Guardian</h3>
+                        <p>Emotional intelligence tracking, motivation monitoring, and personalized wellness checks</p>
+                        <div class="card-tag">AI-POWERED</div>
+                    </div>
+                </div>
+
+                <div class="feature-card" onclick="alert('Pause & Ask available in video lessons!')">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-circle-question"></i>
+                        </div>
+                        <h3>Instant Doubt Solver</h3>
+                        <p>Pause any lesson, ask questions, get AI-generated explanations with VR visualizations</p>
+                        <div class="card-tag">REAL-TIME</div>
+                    </div>
+                </div>
+
+                <div class="feature-card" onclick="openVrLearning()">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="feature-icon">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                        <h3>VR Learning Worlds</h3>
+                        <p>Immersive virtual reality labs for Physics, Chemistry, and Mathematics exploration</p>
+                        <div class="card-tag">IMMERSIVE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Footer -->
+        <footer id="contact" class="cyber-footer">
+            <div class="footer-content">
+                <h3>CONNECT WITH EDUCATIONVISION AI</h3>
+                <p class="contact-email"><i class="fas fa-envelope"></i> naresh142107@gmail.com</p>
+                <p class="copyright">&copy; 2024 EducationVision AI • Team OG • All Rights Reserved</p>
+            </div>
+        </footer>
+    </section>
+
+    <!-- Mother AI Dashboard -->
+    <section id="mother-ai-dashboard-page" class="page">
+        <div class="dashboard-grid">
+            <aside class="dashboard-sidebar">
+                <h2 class="dashboard-title">
+                    <i class="fas fa-brain"></i> MOTHER AI
+                    <span class="status-badge">ONLINE</span>
+                </h2>
+
+                <button id="parent-view-toggle" class="mode-toggle-btn" onclick="toggleParentView(this)">
+                    <i class="fas fa-toggle-off"></i> PARENT MODE
+                </button>
+
+                <div class="ai-greeting">
+                    <p id="ai-greeting">Analyzing your learning patterns...</p>
+                </div>
+
+                <div class="metrics-grid" id="student-metrics">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <i class="fas fa-chart-line"></i>
+                            <span>SCIENCE MASTERY</span>
+                        </div>
+                        <div class="progress-ring">
+                            <svg width="120" height="120">
+                                <circle cx="60" cy="60" r="54"></circle>
+                                <circle cx="60" cy="60" r="54" id="progress-circle"></circle>
+                            </svg>
+                            <div class="progress-value" id="science-mastery-value">88%</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <i class="fas fa-clock"></i>
+                            <span>FOCUS TIME</span>
+                        </div>
+                        <div class="metric-value" id="focus-time">2h 45m</div>
+                        <div class="metric-label">TODAY</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <i class="fas fa-trophy"></i>
+                            <span>WEEKLY RANK</span>
+                        </div>
+                        <div class="metric-value rank-value" id="weekly-rank">#7</div>
+                        <div class="metric-label">TOP 10%</div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <i class="fas fa-smile"></i>
+                            <span>WELLBEING</span>
+                        </div>
+                        <div class="metric-value" id="engagement-score">GOOD</div>
+                        <div class="metric-label">EMOTIONAL STATE</div>
+                    </div>
+                </div>
+
+                <button class="action-btn simulation-btn" onclick="simulateSessionComplete()">
+                    <i class="fas fa-play"></i> SIMULATE SESSION
+                </button>
+            </aside>
+
+            <main class="dashboard-main">
+                <h2 id="summary-heading" class="main-title">
+                    <i class="fas fa-graduation-cap"></i> PERSONALIZED LEARNING PATH
+                </h2>
+                
+                <div class="recommendation-card">
+                    <p id="summary-text">Mother AI recommends revisiting <strong>Newton's Laws</strong> (Mastery: 72%) before advancing to <strong>Organic Chemistry</strong>. This optimization will boost your performance by 23%.</p>
+                </div>
+
+                <div class="action-grid">
+                    <button class="cyber-btn" onclick="navigateTo('ai-modes-demo')">
+                        <i class="fas fa-robot"></i> AI TUTOR MODES
+                    </button>
+                    <button class="cyber-btn secondary-glow" onclick="alert('VR Time Machine launching...')">
+                        <i class="fas fa-history"></i> VR TIME MACHINE
+                    </button>
+                </div>
+
+                <div class="career-bridge-card">
+                    <h3><i class="fas fa-briefcase"></i> CAREER PROJECTION</h3>
+                    <p>Based on your Math & Science proficiency, AI predicts optimal career paths:</p>
+                    <div class="career-tags">
+                        <span class="career-tag">Data Scientist</span>
+                        <span class="career-tag">Aerospace Engineer</span>
+                        <span class="career-tag">AI Researcher</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Vision/Roadmap Page -->
+    <section id="vision-page" class="page">
+        <div class="vision-container">
+            <h1 class="vision-title gradient-text">EDU-OS: GLOBAL EDUCATION SYSTEM</h1>
+            <p class="vision-subtitle">From Prototype to Worldwide Platform</p>
+
+            <div class="roadmap-timeline">
+                <div class="phase-card phase-1">
+                    <div class="phase-badge">PHASE 1</div>
+                    <h3>Prototype Launch</h3>
+                    <span class="phase-duration">0-3 Months</span>
+                    <ul>
+                        <li><i class="fas fa-check"></i> MotherAI MVP</li>
+                        <li><i class="fas fa-check"></i> AI Doubt Solver</li>
+                        <li><i class="fas fa-check"></i> Parent Dashboard Lite</li>
+                    </ul>
+                    <div class="status-tag active">LIVE NOW</div>
+                </div>
+
+                <div class="phase-card phase-2">
+                    <div class="phase-badge">PHASE 2</div>
+                    <h3>Platform Expansion</h3>
+                    <span class="phase-duration">1-3 Years</span>
+                    <ul>
+                        <li><i class="fas fa-spinner"></i> Full VR/AR Integration</li>
+                        <li><i class="fas fa-spinner"></i> Advanced Parent Analytics</li>
+                        <li><i class="fas fa-spinner"></i> Adaptive Learning Engine</li>
+                        <li><i class="fas fa-spinner"></i> Multi-language Support</li>
+                    </ul>
+                    <div class="status-tag">IN DEVELOPMENT</div>
+                </div>
+
+                <div class="phase-card phase-3">
+                    <div class="phase-badge">PHASE 3</div>
+                    <h3>Global Scale</h3>
+                    <span class="phase-duration">3-7 Years</span>
+                    <ul>
+                        <li><i class="fas fa-star"></i> Virtual Global Campus</li>
+                        <li><i class="fas fa-star"></i> Career Pipeline Engine</li>
+                        <li><i class="fas fa-star"></i> Education Operating System</li>
+                    </ul>
+                    <div class="status-tag future">FUTURE VISION</div>
+                </div>
+            </div>
+
+            <div class="vision-goal">
+                <i class="fas fa-bullseye"></i>
+                <p>MISSION: Reduce global learning gap by 50% and make personalized mentorship a universal right</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Modes Demo Page -->
+    <section id="ai-modes-demo-page" class="page">
+        <div class="modes-container">
+            <h1 class="modes-title">AI TUTOR SWARM: ADAPTIVE TEACHING</h1>
+            <p class="modes-subtitle">One Concept. Multiple Teaching Styles. Maximum Retention.</p>
+
+            <div class="modes-grid">
+                <div class="mode-card" onclick="showModePreview('Scientist', 'Technical depth with equations, proofs, and advanced problem-solving', 'Physics Avatar')">
+                    <div class="mode-icon scientist">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>SCIENTIST MODE</h3>
+                    <p>Deep technical analysis with mathematical rigor</p>
+                </div>
+
+                <div class="mode-card" onclick="showModePreview('Storyteller', 'Gamified narratives with visual analogies and adventure-based learning', 'Superhero Teachers')">
+                    <div class="mode-icon storyteller">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>STORYTELLER MODE</h3>
+                    <p>Concepts as engaging stories and adventures</p>
+                </div>
+
+                <div class="mode-card" onclick="showModePreview('Engineer', 'Real-world applications, VR experiments, and career connections', 'Skill Bridge')">
+                    <div class="mode-icon engineer">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>ENGINEER MODE</h3>
+                    <p>Practical applications and hands-on learning</p>
+                </div>
+            </div>
+
+            <div id="mode-preview-box" class="mode-preview">
+                <h4 id="mode-preview-title"><i class="fas fa-eye"></i> SELECT A MODE TO PREVIEW</h4>
+                <p id="mode-preview-desc">Click any card above to see how MotherAI adapts teaching style instantly</p>
+            </div>
+
+            <button class="cyber-btn back-nav" onclick="navigateTo('mother-ai-dashboard')">
+                <i class="fas fa-arrow-left"></i> BACK TO DASHBOARD
+            </button>
+        </div>
+    </section>
+
+    <!-- Courses Page -->
+    <section id="courses-page" class="page">
+        <div class="courses-container">
+            <h1 class="courses-title gradient-text">EXPLORE YOUR LEARNING PATH</h1>
+            
+            <div class="courses-grid">
+                <div class="course-card" onclick="loadSubCourses('school', true)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=10" alt="School Education">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Lower Education</h3>
+                        <p>Nursery to Grade 10 • Foundation Building</p>
+                        <div class="course-tag">K-10</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('higher_secondary', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=11" alt="Higher Secondary">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Higher Secondary</h3>
+                        <p>Grades 11-12 • Stream Specialization</p>
+                        <div class="course-tag">11-12</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('vocational', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=12" alt="Vocational">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Vocational Training</h3>
+                        <p>ITI • Polytechnic • Skill Development</p>
+                        <div class="course-tag">SKILL</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('undergraduate', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=13" alt="Undergraduate">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Undergraduate</h3>
+                        <p>B.Tech • MBBS • B.Com • Law</p>
+                        <div class="course-tag">UG</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('postgraduate', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=14" alt="Postgraduate">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Postgraduate</h3>
+                        <p>M.Tech • MBA • M.Sc • Research</p>
+                        <div class="course-tag">PG</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('professional', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=15" alt="Professional">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Professional Courses</h3>
+                        <p>AI • Cybersecurity • Cloud • Certifications</p>
+                        <div class="course-tag">PRO</div>
+                    </div>
+                </div>
+
+                <div class="course-card" onclick="loadSubCourses('competitive', false)">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/400/300?random=16" alt="Competitive">
+                        <div class="course-overlay"></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Competitive Exams</h3>
+                        <p>UPSC • SSC • Banking • Defense</p>
+                        <div class="course-tag">EXAM</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sub Courses Page -->
+    <section id="sub-courses-page" class="page">
+        <div class="sub-courses-wrapper">
+            <h2 id="sub-courses-title" class="page-title">SELECT CURRICULUM</h2>
+            
+            <div class="sub-course-layout">
+                <div class="course-preview">
+                    <img id="sub-course-image-src" src="https://picsum.photos/800/500?random=17" alt="Course">
+                </div>
+                <ul id="sub-course-list" class="curriculum-list"></ul>
+            </div>
+
+            <button class="cyber-btn back-nav" onclick="navigateTo('courses')">
+                <i class="fas fa-arrow-left"></i> BACK TO COURSES
+            </button>
+        </div>
+    </section>
+
+    <!-- VR Learning Page -->
+    <section id="vr-learning-page" class="page">
+        <div class="vr-wrapper">
+            <h2 id="vr-learning-title" class="page-title">VR LEARNING MODULES</h2>
+            
+            <div class="sub-course-layout">
+                <div class="course-preview vr-preview">
+                    <img id="vr-learning-image-src" src="https://picsum.photos/800/500?random=40" alt="VR Lab">
+                    <div class="vr-badge"><i class="fas fa-vr-cardboard"></i> IMMERSIVE</div>
+                </div>
+                <ul id="vr-learning-list" class="curriculum-list"></ul>
+            </div>
+
+            <button class="cyber-btn back-nav" onclick="navigateTo('home')">
+                <i class="fas fa-arrow-left"></i> BACK TO HOME
+            </button>
+        </div>
+    </section>
+
+    <!-- Chapter/Video Player Page -->
+    <section id="chapter-page" class="page">
+        <div class="chapter-layout">
+            <aside class="chapter-sidebar">
+                <h3><span id="chapter-breadcrumb">Course</span></h3>
+                <button class="cyber-btn back-nav" id="chapter-back-button" style="width: 100%;">
+                    <i class="fas fa-arrow-left"></i> BACK
+                </button>
+
+                <div id="adaptive-mode-indicator" class="mode-indicator">
+                    <h4 id="mode-status-title"><i class="fas fa-robot"></i> SCIENTIST MODE</h4>
+                    <p id="mode-status-description">AI optimizing your experience...</p>
+                </div>
+
+                <div class="tutor-swarm">
+                    <h4><i class="fas fa-users"></i> AI TUTOR SWARM</h4>
+                    <div id="tutor-swarm-list">
+                        <button class="tutor-mode-btn active" onclick="changeTutorMode('Scientist', 'Technical explanation')">
+                            <i class="fas fa-flask"></i> Scientist
+                        </button>
+                        <button class="tutor-mode-btn" onclick="changeTutorMode('Storyteller', 'Story-based learning')">
+                            <i class="fas fa-book"></i> Storyteller
+                        </button>
+                        <button class="tutor-mode-btn" onclick="changeTutorMode('Engineer', 'Practical application')">
+                            <i class="fas fa-tools"></i> Engineer
+                        </button>
+                    </div>
+                </div>
+
+                <div id="dynamic-chapter-list" class="chapter-list"></div>
+            </aside>
+
+            <main class="chapter-main">
+                <h2 id="chapter-title" class="chapter-heading">LESSON TITLE</h2>
+                
+                <div class="video-container">
+                    <iframe id="lesson-video" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+
+                <div class="pause-ask-section">
+                    <h3><i class="fas fa-pause-circle"></i> PAUSE & ASK AI</h3>
+                    <p>Get instant answers without judgment</p>
+                    
+                    <div class="doubt-input-container">
+                        <input type="text" id="doubt-input" placeholder="Type your doubt here...">
+                        <button class="ask-btn" onclick="handlePauseAndAsk()">
+                            <i class="fas fa-paper-plane"></i> ASK
+                        </button>
+                    </div>
+
+                    <button class="cyber-btn vr-gen-btn" onclick="simulateVRContentGeneration()">
+                        <i class="fas fa-magic"></i> GENERATE VR SCENE
+                    </button>
+
+                    <div id="mother-ai-response" class="ai-response">
+                        <i class="fas fa-robot"></i> MotherAI ready to assist...
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Floating AI Chat Button -->
+    <div class="ai-chat-fab" onclick="toggleChatModal()">
+        <i class="fas fa-comments"></i>
+        <span class="pulse-ring"></span>
+    </div>
+
+    <!-- AI Chat Modal -->
+    <div id="chat-modal" class="chat-modal">
+        <div class="chat-header">
+            <div class="chat-title">
+                <i class="fas fa-brain"></i> MOTHERAI ASSISTANT
+                <span class="online-indicator"></span>
+            </div>
+            <button class="chat-close" onclick="toggleChatModal()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chat-messages" id="chat-window">
+            <div class="chat-message ai-message">
+                Hello! I'm MotherAI. I'm here to support your learning journey. How are you feeling today?
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <input type="text" id="chat-input" placeholder="Type your message..." onkeypress="if(event.key === 'Enter') sendChatMessage()">
+            <button class="send-btn" onclick="sendChatMessage()">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/app.js"></script>
+    
+    <script src="/js/chatbot.js"></script>
+    
+    
+</body>
+</html>
